@@ -1,0 +1,14 @@
+name: First workflow
+on: workflow_dispatch
+jobs:
+    FirstJob:
+        runs-on: ubuntu-latest
+        steps:
+           - name: Step1
+             run: echo "Hello World!!"
+           - name: Step2
+             run: echo "GoodBye world!!!"
+           - name: Step3
+             run: |
+                 echo "This is a"
+                 echo "multi line run step"
